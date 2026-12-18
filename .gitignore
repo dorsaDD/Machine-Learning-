@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+/cleaned_dataset.csv
+/cleaned_encoded_dataset.csv
+/featured_dataset.csv
+/featured_dataset_binned.csv
+/*.png
+/feature_importance_plots/
